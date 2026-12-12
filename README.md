@@ -4,4 +4,4 @@
 
 ![](https://count.getloli.com/get/@10ge6?theme=rule34)
 
-swe intern @brexhq
+ai engineer @valorcapital
